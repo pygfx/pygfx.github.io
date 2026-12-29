@@ -261,6 +261,11 @@ a.button:hover {
 a.button.yellow { background-color: #FFC532; color:#000;}
 a.button.yellow:hover { background-color: #EFB522;}
 
+blockquote {
+    border-left: 4px solid #777;
+    padding-left: 2em;
+}
+
 /**************** Special panels ****************/
 
 .project-container {
